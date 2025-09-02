@@ -1,0 +1,305 @@
+/* Importamos tipografías */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #ee77321f; /*#ee763266*/
+  margin: 0;
+  padding: 0;
+  color: #1d1d1d;
+}
+
+header {
+  background: #ffffff;
+  color: rgb(10, 1, 1);
+  text-align: center;
+  padding: 44px;
+  font-family: 'Playfair Display', serif;
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  height: 150px; 
+}
+.logo-header {
+  max-width: 100%;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2E8B57;
+}
+
+.logo img {
+  height: 30px;
+  object-fit: contain;
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+nav ul li a:hover {
+  color: #2E8B57;
+}
+
+nav .carrito {
+  background: #ffa33b;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav .carrito a {
+  color: #fff; /* Cambia #fff por el color que prefieras */
+  text-decoration: none;
+  font-weight: lighter;
+}
+
+.banner {
+  background: none;
+  height: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(0, 0, 0, 0.856);/*139, 66, 66 -- 148, 29, 29*/
+  font-size: 40px;
+  font-family: 'Playfair Display', serif;
+  padding: 1 40px;
+}
+
+.banner-text {
+  flex: 1;
+}
+
+.banner-text h6 {
+  color: rgba(0, 0, 0, 0.856);        /* Cambia el color */
+  font-size: 0.6em;       /* Cambia el tamaño */
+  font-style: italic;     /* Pone cursiva */
+  font-weight: 600;       /* Semi-negrita */
+  margin-top: 10px;       /* Espacio arriba */
+  letter-spacing: 1px;    /* Espaciado entre letras */
+}
+
+.banner-img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.banner-img img {
+  max-height: 350px;
+  width: auto;
+  border-radius: 10px;
+}
+
+section {
+  padding: 100px 300px;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffa33bbe;
+  padding:32px;
+  border-radius: 20px;
+  box-shadow: 50 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 200px;
+}
+
+.card h3 {
+  color: #8B4513;
+}
+
+.card.filter-options {
+  width: 100%;
+  max-width: 370px; /* O el valor que prefieras */
+  margin:  auto ; /* Centrado horizontal y margen inferior */
+}
+
+button {
+  background: #05793775;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #246b44;
+}
+
+footer {
+  background: #2E8B57;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+.impacto-section {
+  padding: 40px 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.text-container {
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin: 20px 0;
+  text-align: left;
+}
+
+.btn-filtro {
+  background: #4e9a51;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 1em;
+  font-weight: 500;
+  margin-left: 16px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(76,175,80,0.12);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.btn-filtro:hover {
+  background: #388e3c;
+  box-shadow: 0 4px 12px rgba(76,175,80,0.18);
+}
+
+/* Filtros en línea horizontal */
+.filtro-horizontal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+footer {
+  background: #2E8B57;
+  color: white;
+  text-align: center;
+  padding: 40px 20px 0; /* Padding superior y a los lados, sin padding inferior */
+  margin-top: 40px;
+  border-top: 5px solid #8B4513;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between; /* Distribuye el espacio entre las columnas */
+  flex-wrap: wrap; /* Permite que las columnas se envuelvan si la pantalla es muy pequeña */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-column {
+  flex: 1; /* Hace que cada columna ocupe una parte igual del espacio */
+  padding: 0 10px;
+  margin-bottom: 20px;
+  text-align: left; /* Alinea el texto a la izquierda dentro de cada columna */
+}
+
+.footer-column h3 {
+  color: white;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 5px;
+}
+
+.footer-column ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+.social-links {
+  display: flex; /* Mantiene los iconos en una fila */
+  gap: 15px; /* Espacio entre los iconos */
+}
+
+.social-links img {
+  width: 30px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.social-links img:hover {
+  transform: scale(1.1);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  background-color: #246b44;
+  border-top: 1px solid #3d885a;
+}
+
+.footer-column button {
+  background: white;
+  color: #2E8B57;
+  border: 2px solid #2E8B57;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.card h3 a {
+  color: #8B4513;
+  text-decoration: none;
+}
+
+.card h3 a:hover {
+  text-decoration: underline;
+}
